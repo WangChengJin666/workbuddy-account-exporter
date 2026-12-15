@@ -1,0 +1,13 @@
+# 构建产物
+dist/
+build/
+*.spec
+__pycache__/
+*.pyc
+
+# 本地临时/测试
+_test_*/
+_gui_*/
+_guard_*/
+*.log
+.DS_Store
