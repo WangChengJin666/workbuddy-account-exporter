@@ -9,9 +9,11 @@ WorkBuddy 自带的「设置 → 数据导入」只支持 ChatGPT / Cursor / Cla
 
 ---
 
-## 方式一：直接双击 exe（推荐）
+## 方式一：直接下载 / 双击 exe（推荐）
 
-到 `dist/` 下双击 **`WorkBuddy账号迁移工具.exe`**，出现窗口后：
+到 [Releases](https://github.com/WangChengJin666/workbuddy-account-exporter/releases) 页面
+下载附件 **`WorkBuddy-account-migrator-v0.1.0.exe`**（无需安装 Python），
+或自行运行 `build_exe.bat` 后取 `dist/` 下的 exe。双击运行，出现窗口后：
 
 **导出**
 1. 「WorkBuddy 数据目录」会自动填好（也可点「浏览…」改指某个数据目录）；
@@ -57,7 +59,7 @@ WorkBuddy账号迁移工具.exe convert --package D:\wb-transfer\wb-migrate-xxx 
 | `convert_to_claude_source.py` | 可选：转成 Claude Code 数据源，走原生「数据导入」界面 |
 | `wb_migrate_gui.py` | 图形界面入口（tkinter），打包成 exe 的入口文件 |
 | `build_exe.bat` | 一键用 PyInstaller 打包 exe |
-| `dist/WorkBuddy账号迁移工具.exe` | 打包好的单文件程序 |
+| `dist/WorkBuddy账号迁移工具.exe` | 本地打包产物（build_exe.bat 生成；Release 附件名为 `WorkBuddy-account-migrator-v0.1.0.exe`） |
 
 Python 3.9+，无第三方依赖。
 
